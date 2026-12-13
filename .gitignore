@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local Python environments and caches
+.venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Downloaded and processed research datasets
+datasets/raw/
+datasets/processed/
+
+# Local operating system files
+.DS_Store
+Thumbs.db
